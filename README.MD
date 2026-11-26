@@ -14,6 +14,7 @@
 ## 📝 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [回到QQ邮箱](https://www.imcry.vip/post/2026-11-26-1609/)
 - [再次将WIN11的右键菜单恢复成经典样式](https://www.imcry.vip/post/2026-11-23-1911/)
 - [三亚的中小学居然也开始放秋假了](https://www.imcry.vip/post/2026-11-17-1845/)
 - [不止一次梦到那间屋子](https://www.imcry.vip/post/2026-11-16-724/)
@@ -23,7 +24,6 @@
 - [从阿里云企业邮转移到网易企业邮](https://www.imcry.vip/post/2026-11-7-2152/)
 - [空气炸锅之奥尔良鸡翅](https://www.imcry.vip/post/2026-11-6-240/)
 - [腾讯云EdgeOne-Makers计费调整](https://www.imcry.vip/post/2026-11-5-057/)
-- [终于约上了摩托科目一的考试](https://www.imcry.vip/post/2026-11-4-2207/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
