@@ -14,6 +14,7 @@
 ## 📝 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [如果没装拦截插件，我真以为网上的广告变少了](https://www.imcry.vip/post/2026-12-10-1404/)
 - [大雪？32度？出门逛逛](https://www.imcry.vip/post/2026-12-7-1243/)
 - [第二本驾驶证](https://www.imcry.vip/post/2026-12-3-1907/)
 - [大叔的婚礼](https://www.imcry.vip/post/2026-11-30-2032/)
@@ -23,7 +24,6 @@
 - [三亚的中小学居然也开始放秋假了](https://www.imcry.vip/post/2026-11-17-1845/)
 - [不止一次梦到那间屋子](https://www.imcry.vip/post/2026-11-16-724/)
 - [加速通过科一和科四，成功预约科二和科三](https://www.imcry.vip/post/2026-11-12-639/)
-- [两天的大风让三亚入了秋](https://www.imcry.vip/post/2026-11-11-1553/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
