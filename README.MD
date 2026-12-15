@@ -14,6 +14,7 @@
 ## 📝 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [突然失效的手机卡](https://www.imcry.vip/post/2026-12-15-2356/)
 - [前两天反馈了EdgeOne-Makers的一处显示问题](https://www.imcry.vip/post/2026-12-11-1448/)
 - [如果没装拦截插件，我真以为网上的广告变少了](https://www.imcry.vip/post/2026-12-10-1404/)
 - [大雪？32度？出门逛逛](https://www.imcry.vip/post/2026-12-7-1243/)
@@ -23,7 +24,6 @@
 - [回到QQ邮箱](https://www.imcry.vip/post/2026-11-26-1609/)
 - [再次将WIN11的右键菜单恢复成经典样式](https://www.imcry.vip/post/2026-11-23-1911/)
 - [三亚的中小学居然也开始放秋假了](https://www.imcry.vip/post/2026-11-17-1845/)
-- [不止一次梦到那间屋子](https://www.imcry.vip/post/2026-11-16-724/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
