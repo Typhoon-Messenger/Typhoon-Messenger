@@ -14,6 +14,7 @@
 ## 📝 最新博客文章
 
 <!-- BLOG-POST-LIST:START -->
+- [唯独剩下脚](https://www.imcry.vip/post/2026-12-20-2032/)
 - [复联五？看的我非常恼火！](https://www.imcry.vip/post/2026-12-16-2040/)
 - [突然失效的手机卡](https://www.imcry.vip/post/2026-12-15-2356/)
 - [前两天反馈了EdgeOne-Makers的一处显示问题](https://www.imcry.vip/post/2026-12-11-1448/)
@@ -23,7 +24,6 @@
 - [大叔的婚礼](https://www.imcry.vip/post/2026-11-30-2032/)
 - [睡醒一小时，迷迷糊糊上错车](https://www.imcry.vip/post/2026-11-30-1903/)
 - [回到QQ邮箱](https://www.imcry.vip/post/2026-11-26-1609/)
-- [再次将WIN11的右键菜单恢复成经典样式](https://www.imcry.vip/post/2026-11-23-1911/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
